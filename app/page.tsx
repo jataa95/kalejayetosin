@@ -5,9 +5,9 @@ import Preloader from "@/components/Preloader";
 import Cursor from "@/components/Cursor";
 import Lightbox from "@/components/Lightbox";
 import WorkIndex from "@/components/WorkIndex";
+import Hero from "@/components/Hero";
 import { chapters, closeUps, works } from "@/lib/works";
 
-import heroWork from "@/assets/works/oval-blue.jpg";
 import artistStudio from "@/assets/works/artist-studio.jpg";
 import roundMockup from "@/assets/works/round-mockup.jpg";
 import street from "@/assets/works/photo-street-1.jpg";
@@ -110,52 +110,7 @@ export default function Home() {
       <Lightbox />
 
       <main id="main">
-        {/* ——— Hero ——— */}
-        <section className="hero" id="top">
-          <p className="hero-tag hero-tag--a mono" data-rise>
-            Painter &amp; textile artist
-          </p>
-          <p className="hero-tag hero-tag--b mono" data-rise>
-            b. 1992 — Nigeria
-          </p>
-          <p className="hero-tag hero-tag--c mono" data-rise>
-            Selected works
-            <br />
-            2023 — 2026
-          </p>
-
-          <h1 className="hero-name" aria-label="Tosin Kalejaye">
-            <span className="hero-line hero-line--1" aria-hidden>
-              <span data-rise>Tosin</span>
-            </span>
-            <span className="hero-line hero-line--2" aria-hidden>
-              <span data-rise>
-                <em>Kalejaye</em>
-              </span>
-            </span>
-          </h1>
-
-          <figure className="hero-art" data-speed="-0.12">
-            <button className="hero-art-btn" data-open-work="untitled-2026" data-cursor="View">
-              <Image
-                src={heroWork}
-                alt="Untitled, 2026 — an oval profile stitched from maroon Aṣọ-Òkè and yellow woven plastic on a painted blue ground"
-                placeholder="blur"
-                loading="eager"
-                fetchPriority="high"
-                sizes="(max-width: 900px) 70vw, 30vw"
-              />
-            </button>
-            <figcaption className="mono">
-              <em>Untitled</em>, 2026 — Aṣọ-Òkè, Ghana Must Go bag, oil on canvas
-            </figcaption>
-          </figure>
-
-          <a href="#statement" className="hero-scroll mono" data-rise>
-            <span className="hero-scroll-line" />
-            Scroll
-          </a>
-        </section>
+        <Hero />
 
         {/* ——— Statement ——— */}
         <section className="statement" id="statement">

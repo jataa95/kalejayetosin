@@ -44,7 +44,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en" className={`${serif.variable} ${sans.variable} ${mono.variable}`}>
       <body>
         <noscript>
-          <style>{`.preloader{display:none!important}[data-reveal],[data-word]{opacity:1!important;transform:none!important}.hero [data-rise],.hero-art-btn,.hero-art figcaption{transform:none!important;opacity:1!important}`}</style>
+          <style>{`.preloader{display:none!important}[data-reveal],[data-word]{opacity:1!important;transform:none!important}.hero [data-rise],.loom-strip-in,.loom-caption{transform:none!important;opacity:1!important}.loom-seam{clip-path:none!important}`}</style>
         </noscript>
         {children}
       </body>
