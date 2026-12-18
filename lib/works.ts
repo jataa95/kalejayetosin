@@ -13,7 +13,8 @@ import betweenTwoHeld from "@/assets/works/between-two-held.jpg";
 import roundMockup from "@/assets/works/round-mockup.jpg";
 import artistStudio from "@/assets/works/artist-studio.jpg";
 
-import grace from "@/assets/works/gathered-in-grace.jpg";
+import grace from "@/assets/works/gathered-in-grace-flat.jpg";
+import graceCanvas from "@/assets/works/gathered-in-grace.jpg";
 import graceD1 from "@/assets/works/grace-detail-1.jpg";
 import graceD2 from "@/assets/works/grace-detail-2.jpg";
 import graceD3 from "@/assets/works/grace-detail-3.jpg";
@@ -28,7 +29,8 @@ import timbsD2 from "@/assets/works/timbs-detail-2.jpg";
 import papa from "@/assets/works/papa.jpg";
 import papaCanvas from "@/assets/works/papa-canvas.jpg";
 
-import quiet from "@/assets/works/quiet-space.jpg";
+import quiet from "@/assets/works/quiet-space-flat.jpg";
+import quietCanvas from "@/assets/works/quiet-space.jpg";
 import quietD1 from "@/assets/works/quiet-space-detail-1.jpg";
 import quietD2 from "@/assets/works/quiet-space-detail-2.jpg";
 
@@ -97,6 +99,7 @@ export const works: Work[] = [
       { src: graceD3, alt: "Detail — woman glancing over her shoulder" },
       { src: graceD4, alt: "Detail — woman in a pink head wrap" },
       { src: graceD1, alt: "Detail — young woman with braids" },
+      { src: graceCanvas, alt: "Gathered in Grace, the stretched canvas" },
       { src: graceRoom, alt: "Gathered in Grace in a room setting" },
     ],
   },
@@ -171,6 +174,7 @@ export const works: Work[] = [
       { src: quiet, alt: "Full view" },
       { src: quietD1, alt: "Detail — profile and hands" },
       { src: quietD2, alt: "Detail — the drawn face" },
+      { src: quietCanvas, alt: "The stretched canvas" },
     ],
   },
   {
@@ -233,4 +237,67 @@ export const works: Work[] = [
     alt: "A young man leaning on a steering wheel, seen through a car window",
     views: [{ src: earlyDriver, alt: "Earlier work" }],
   },
+];
+
+/* ——— Chapters: the works given a full "room" on the page ——— */
+export type Chapter = {
+  slug: string;
+  numeral: string;
+  kicker: string;
+  paragraphs: string[];
+  details: { src: StaticImageData; alt: string; caption: string }[];
+};
+
+export const chapters: Chapter[] = [
+  {
+    slug: "solitude",
+    numeral: "I",
+    kicker: "Shown in Porto, 2026",
+    paragraphs: [
+      "Solitude explores the relationship between displacement, identity, memory and the experience of being inwardly disconnected from one’s familiar surroundings. The central figure, eyes closed, evokes a retreat into the self where personal memories, emotions and questions of belonging quietly unfold.",
+      "Aṣọ-Òkè stands for cultural identity, memory and continuity; the Ghana Must Go weave for migration, displacement and the African migrant experience. Together they consider solitude as an internal condition — carrying fragments of home across geographical and cultural boundaries.",
+    ],
+    details: [
+      { src: solitudeHanging, alt: "Solitude suspended on a gallery wall", caption: "Installation view" },
+      { src: galleryVisitor, alt: "A visitor looking at Solitude", caption: "In the gallery, Porto" },
+    ],
+  },
+  {
+    slug: "gathered-in-grace",
+    numeral: "II",
+    kicker: "Oil on canvas, 2026",
+    paragraphs: [
+      "Four women gathered close in a field of ochre. Their faces are drawn as much as painted — hatched in charcoal tones and crossed by the zig-zag lines that run through Kalejaye’s figures like seams.",
+      "Flakes of bright ochre drift across the surface, catching on hair and shoulder: a portrait of kinship, closeness and the grace of being held together.",
+    ],
+    details: [
+      { src: graceD2, alt: "Detail of a woman with an afro looking out", caption: "Detail" },
+      { src: graceD4, alt: "Detail of a woman in a pink head wrap", caption: "Detail" },
+    ],
+  },
+  {
+    slug: "timbs-on",
+    numeral: "III",
+    kicker: "Mixed media, oil on canvas, 2026",
+    paragraphs: [
+      "A young man bends to lace his boots. The lace becomes a single drawn thread that leaves his hands and runs across the floor to the dog sitting beside him.",
+      "An everyday gesture turned into a line of companionship — the title says the rest: never walking alone.",
+    ],
+    details: [
+      { src: timbsD2, alt: "Detail of the head and textured hair", caption: "Detail" },
+      { src: timbsD1, alt: "Detail of hands lacing the boot", caption: "Detail" },
+    ],
+  },
+];
+
+/* ——— Up close: surface details ——— */
+export const closeUps: { src: StaticImageData; alt: string; work: string }[] = [
+  { src: graceD1, alt: "Charcoal hatching across a young woman’s face", work: "Gathered in Grace" },
+  { src: quietD2, alt: "The drawn face of Her Quiet Space, eyes closed", work: "Her Quiet Space" },
+  { src: timbsD1, alt: "Hands lacing a tan boot", work: "Timbs On, Never Walking Alone" },
+  { src: betweenTwoHeld, alt: "Stitched Aṣọ-Òkè portrait held against black", work: "Between the Two" },
+  { src: graceD3, alt: "A woman glancing over her shoulder", work: "Gathered in Grace" },
+  { src: quietD1, alt: "Profile with hands pressed to the lips", work: "Her Quiet Space" },
+  { src: papa, alt: "A father holding his daughter", work: "Papa" },
+  { src: timbsD2, alt: "Impasto hair flecked with ochre", work: "Timbs On, Never Walking Alone" },
 ];

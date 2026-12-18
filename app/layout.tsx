@@ -1,18 +1,25 @@
 import type { Metadata, Viewport } from "next";
-import { Instrument_Serif, Inter } from "next/font/google";
+import { Cormorant_Garamond, Geist, Geist_Mono } from "next/font/google";
+import "lenis/dist/lenis.css";
 import "./globals.css";
 
-const serif = Instrument_Serif({
-  subsets: ["latin", "latin-ext"],
-  weight: "400",
+const serif = Cormorant_Garamond({
+  subsets: ["latin", "latin-ext", "vietnamese"],
+  weight: ["300", "400", "500"],
   style: ["normal", "italic"],
   variable: "--font-serif",
   display: "swap",
 });
 
-const sans = Inter({
-  subsets: ["latin", "latin-ext"],
+const sans = Geist({
+  subsets: ["latin", "latin-ext", "vietnamese"],
   variable: "--font-sans",
+  display: "swap",
+});
+
+const mono = Geist_Mono({
+  subsets: ["latin", "latin-ext", "vietnamese"],
+  variable: "--font-mono",
   display: "swap",
 });
 
@@ -29,13 +36,18 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#f2ece2",
+  themeColor: "#0c0a08",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${serif.variable} ${sans.variable}`}>
-      <body>{children}</body>
+    <html lang="en" className={`${serif.variable} ${sans.variable} ${mono.variable}`}>
+      <body>
+        <noscript>
+          <style>{`.preloader{display:none!important}[data-reveal],[data-word]{opacity:1!important;transform:none!important}.hero [data-rise],.hero-art-btn,.hero-art figcaption{transform:none!important;opacity:1!important}`}</style>
+        </noscript>
+        {children}
+      </body>
     </html>
   );
 }

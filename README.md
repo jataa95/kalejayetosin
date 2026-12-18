@@ -26,3 +26,5 @@ Deploys to Vercel with no extra configuration.
 - **Images** in `assets/works/` are imported statically. Next.js serves them resized with blur placeholders.
 - **Studio video** is `public/studio.mp4`, with the poster image `public/studio-poster.jpg`.
 - **Page copy** (hero, about, studio, exhibitions, contact) is in `app/page.tsx`. Styles are in `app/globals.css`.
+- **Chapters and close-ups** (the "Three rooms" and "The surface" sections) are also in `lib/works.ts`, as `chapters` and `closeUps`.
+- **Motion** (smooth scroll, reveals, parallax, the pinned horizontal strip) is in `components/Motion.tsx`. The intro, cursor, menu, index and lightbox each have their own file in `components/`.
